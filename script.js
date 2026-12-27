@@ -5,7 +5,7 @@ const hospital = {
   map: 'https://maps.app.goo.gl/JpPoB9mwDVEi7yqMA',
   email: 'drsudhirnarkhede@gmail.com',
   hours: '',
-  gynReg: '',
+  gynReg: '79503',
   denReg: ''
 };
 
