@@ -1,6 +1,6 @@
 # Ankur Maternity Hospital
 
-Public website for Ankur Maternity Hospital, Jalgaon. Plain HTML, CSS and JavaScript with no build step.
+Public website for Ankur Maternity Hospital, Jalgaon. 
 
 ## View it locally
 
