@@ -32,9 +32,11 @@ a{color:inherit}
 
 .hero{position:relative;overflow:hidden}
 .hero svg{position:absolute;right:-230px;overflow:visible;top:50%;transform:translateY(-50%);width:min(800px,68vw);height:auto;color:var(--wine);opacity:.26}
-.hero .wrap{position:relative;padding-block:clamp(72px,12vh,132px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:center;gap:20px;padding-block:clamp(56px,9vh,104px)}
+.hero .acts{max-width:360px}
+.building{display:block;width:calc(100% + clamp(0px,(100vw - 1120px)/2,70px));height:auto}
 .hero h1{max-width:9ch}
-.hero p{font-size:clamp(18px,1.7vw,21px);line-height:1.6;max-width:46ch;margin:30px 0 38px;color:var(--soft)}
+.hero p{font-size:clamp(18px,1.7vw,21px);line-height:1.6;max-width:36ch;margin:28px 0 34px;color:var(--soft)}
 
 dt{font-size:14.5px;color:var(--soft)}
 .urgent{background:var(--wine);color:#fff}
@@ -86,6 +88,8 @@ footer p{color:#cfc8cc;font-size:15px}
 
 @media(max-width:860px){
  .top nav{display:none}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:52px 36px}
+ .building{width:calc(100% + 20px);margin-inline:-10px}
  .hero svg{right:-46%;top:34%;width:680px;opacity:.17}
  .head,.cols,.doc,.care ul{grid-template-columns:minmax(0,1fr)}
    .doc .pic{max-width:400px}
