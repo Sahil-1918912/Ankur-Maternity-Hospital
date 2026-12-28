@@ -10,7 +10,9 @@ Then open http://localhost:8000.
 
 ## Update hospital details
 
-Phone, map link, appointment email, consulting hours and registration numbers are in the `hospital` object at the top of `script.js`. An empty value shows as a dashed "needed" box on the page. Doctor profiles are in `index.html`.
+Phone, map link, appointment email and consulting hours are in the `hospital` object at the top of `script.js`. An empty value shows as a dashed "needed" box on the page. Doctor profiles and registration numbers are in `index.html`.
+
+Browsers keep old copies of files. After editing `script.js` or `styles.css`, raise the `?v=` number in `index.html`. When replacing a photo, give the file a new name and update its `src`.
 
 ## Appointment requests
 

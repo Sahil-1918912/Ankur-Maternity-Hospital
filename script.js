@@ -4,9 +4,7 @@ const hospital = {
   phoneLink: 'tel:+912572227335',
   map: 'https://maps.app.goo.gl/JpPoB9mwDVEi7yqMA',
   email: 'drsudhirnarkhede@gmail.com',
-  hours: '',
-  gynReg: '79503',
-  denReg: 'A8346'
+  hours: ''
 };
 
 for (const el of document.querySelectorAll('[data-text]')) {
