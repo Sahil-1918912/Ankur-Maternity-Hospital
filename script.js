@@ -3,8 +3,7 @@ const hospital = {
   phone: '0257-2227335',
   phoneLink: 'tel:+912572227335',
   map: 'https://maps.app.goo.gl/JpPoB9mwDVEi7yqMA',
-  email: 'drsudhirnarkhede@gmail.com',
-  hours: ''
+  email: 'drsudhirnarkhede@gmail.com'
 };
 
 for (const el of document.querySelectorAll('[data-text]')) {
@@ -44,7 +43,9 @@ $('form').addEventListener('submit', e => {
   const problems = [
     ['name', !$('name').value.trim(), 'Enter the patient’s name.'],
     ['phone', !/^[6-9]\d{9}$/.test(digits), 'Enter a 10-digit mobile number.'],
-    ['date', !$('date').value || $('date').value < today, 'Choose today or a later date.']
+    ['date', !$('date').value || $('date').value < today, 'Choose today or a later date.'],
+    ['time', $('time').value === 'Evening' && new Date($('date').value + 'T00:00').getDay() === 0,
+      'Sunday consulting is 10 AM to 12 PM only. Choose morning or another day.']
   ];
   for (const [id, bad] of problems) $(id).setAttribute('aria-invalid', bad);
   const first = problems.find(p => p[1]);

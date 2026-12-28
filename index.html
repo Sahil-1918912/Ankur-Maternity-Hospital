@@ -8,11 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@800&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
-<div class="draft">Draft for review. Dashed boxes mark details still needed.</div>
-
 <header class="top"><div class="wrap">
   <a class="brand" href="#home">Ankur Maternity Hospital</a>
   <nav aria-label="Main"><a href="#doctors">Doctors</a><a href="#care">Care</a><a href="#visit">Visit</a><a class="btn main small" href="#appointment">Request an appointment</a></nav>
@@ -107,8 +105,8 @@
   </div>
   <dl class="rows">
         <div><dt>Reception</dt><dd><a data-text="phone" data-link="phone" href="#visit">Phone number</a></dd></div>
-        <div><dt>Address</dt><dd>Jalgaon, Maharashtra<span><a data-link="map" href="#visit">Open in Google Maps</a></span></dd></div>
-        <div><dt>Consulting hours</dt><dd data-text="hours">Days and timings</dd></div>
+        <div><dt>Address</dt><dd>Plot no. 2, Prabhat Colony, Jalgaon, Maharashtra<span><a data-link="map" href="#visit">Open in Google Maps</a></span></dd></div>
+        <div><dt>Consulting hours</dt><dd><p>Monday to Saturday<span>10 AM to 1 PM, and 5 PM to 7 PM</span></p><p>Sunday<span>10 AM to 12 PM</span></p></dd></div>
       </dl>
 </div></section>
 
@@ -122,7 +120,7 @@
     <div><label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
     <div class="full"><label for="doctor">Doctor</label><select id="doctor"><option>Dr. Sudhir Narkhede, gynaecologist</option><option>Dr. Nayana Narkhede, dentist</option></select></div>
     <div><label for="date">Preferred date</label><input id="date" type="date" required></div>
-    <div><label for="time">Preferred time</label><select id="time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+    <div><label for="time">Preferred time</label><select id="time"><option>Any time</option><option>Morning</option><option>Evening</option></select></div>
     <p class="err full" id="err" role="alert"></p>
     <p class="full soft">This opens your email app with the request filled in, ready to send.</p>
     <div class="full"><button class="btn main">Request appointment</button></div>
@@ -131,10 +129,10 @@
 </div></section>
 </main>
 
-<footer><div class="wrap"><strong>Ankur Maternity Hospital</strong><p>Jalgaon, Maharashtra</p></div></footer>
+<footer><div class="wrap"><strong>Ankur Maternity Hospital</strong><p>Plot no. 2, Prabhat Colony, Jalgaon, Maharashtra</p></div></footer>
 
 <nav class="bar" aria-label="Quick actions"><a data-link="phone" href="#visit">Call</a><a data-link="map" href="#visit">Directions</a><a href="#appointment">Appointment</a></nav>
 
-<script type="module" src="script.js?v=2"></script>
+<script type="module" src="script.js?v=3"></script>
 </body>
 </html>
