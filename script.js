@@ -6,7 +6,7 @@ const hospital = {
   email: 'drsudhirnarkhede@gmail.com',
   hours: '',
   gynReg: '79503',
-  denReg: ''
+  denReg: 'A8346'
 };
 
 for (const el of document.querySelectorAll('[data-text]')) {
