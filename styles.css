@@ -35,6 +35,16 @@ a{color:inherit}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:center;gap:20px;padding-block:clamp(56px,9vh,104px)}
 .hero .acts{max-width:360px}
 .building{display:block;width:calc(100% + 4vw);height:auto}
+.turn{position:relative}
+.turn img{display:block;width:100%;height:auto}
+.turn canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.turn canvas[hidden]{display:none}
+.turn.ready img{opacity:0}
+.turn.dragging canvas{cursor:grabbing}
+.hero .hint{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;margin:0;padding:7px 15px;background:rgba(251,250,249,.92);border:1px solid var(--line);font-size:14px;line-height:1.4;white-space:nowrap;color:var(--soft);pointer-events:none;opacity:0;transition:opacity .4s}
+.hero .hint svg{position:static;transform:none;width:22px;height:11px;fill:none;stroke:var(--wine);stroke-width:1.5;opacity:1}
+.turn.ready .hint{opacity:1}
+.turn .hint.used{opacity:0}
 .hero h1{max-width:9ch}
 .hero p{font-size:clamp(18px,1.35vw,25px);line-height:1.55;max-width:36ch;margin:28px 0 34px;color:var(--soft)}
 

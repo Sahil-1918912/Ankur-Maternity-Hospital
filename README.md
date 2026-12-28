@@ -14,6 +14,8 @@ Phone, map link and appointment email are in the `hospital` object at the top of
 
 Browsers keep old copies of files. After editing `script.js` or `styles.css`, raise the `?v=` number in `index.html`. When replacing a photo, give the file a new name and update its `src`.
 
+The building in the banner turns when dragged. `turn.js` swaps 25 ready-made pictures from `images/building-turn/` (1400 px for large screens, 720 px for phones); number 16 is the opening view and each step is 3 degrees.
+
 ## Appointment requests
 
 The form opens the patient's own email app with the request filled in, addressed to the hospital. The site sends and stores nothing itself.
