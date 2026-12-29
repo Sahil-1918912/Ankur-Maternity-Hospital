@@ -52,12 +52,15 @@ $('form').addEventListener('submit', e => {
   $('err').textContent = problems.filter(p => p[1]).map(p => p[2]).join(' ');
   $('done').hidden = true;
   if (first) { $(first[0]).focus(); return; }
-  // The request goes out from the patient's own email app; the page itself sends nothing.
+  // The page itself sends nothing. On a computer the request opens in Gmail; on a phone, in the email app.
   const request = `Patient: ${$('name').value.trim()}\nMobile: ${digits}\nDoctor: ${$('doctor').value}\n` +
     `Preferred date: ${$('date').value.split('-').reverse().join('-')}\nPreferred time: ${$('time').value}`;
-  $('done').textContent = 'Your email app should open with this request. Press Send there to finish.\n\n' + request +
-    `\n\nIf it does not open, email these details to ${hospital.email} or call ${hospital.phone}.`;
-  location.href = `mailto:${hospital.email}?subject=${encodeURIComponent('Appointment request: ' + $('name').value.trim())}` +
-    `&body=${encodeURIComponent(request.replace(/\n/g, '\r\n'))}`;
+  const subject = encodeURIComponent('Appointment request: ' + $('name').value.trim());
+  const body = encodeURIComponent(request.replace(/\n/g, '\r\n'));
+  $('gmail').href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(hospital.email)}&su=${subject}&body=${body}`;
+  $('mail').href = `mailto:${hospital.email}?subject=${subject}&body=${body}`;
+  $('request').textContent = request;
   $('done').hidden = false;
+  const onPhone = navigator.userAgentData?.mobile ?? /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  $(onPhone ? 'mail' : 'gmail').click();
 });

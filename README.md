@@ -18,4 +18,4 @@ The building in the banner turns when dragged. `turn.js` swaps 25 ready-made pic
 
 ## Appointment requests
 
-The form opens the patient's own email app with the request filled in, addressed to the hospital. The site sends and stores nothing itself.
+The form opens an email with the request filled in, addressed to the hospital: Gmail in a new tab on a computer, the email app on a phone. Buttons below the form offer the other ways if nothing opens. The site sends and stores nothing itself.

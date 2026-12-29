@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@800&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -143,9 +143,14 @@
     <div><label for="date">Preferred date</label><input id="date" type="date" required></div>
     <div><label for="time">Preferred time</label><select id="time"><option>Any time</option><option>Morning</option><option>Evening</option></select></div>
     <p class="err full" id="err" role="alert"></p>
-    <p class="full soft">This opens your email app with the request filled in, ready to send.</p>
+    <p class="full soft">This opens an email with the request filled in. Press Send there to finish.</p>
     <div class="full"><button class="btn main">Request appointment</button></div>
-    <div class="done full" id="done" role="status" hidden></div>
+    <div class="done full" id="done" role="status" hidden>
+      <p><strong>Not sent yet.</strong> Press Send in the email that opens. If nothing opened, choose one:</p>
+      <div class="acts"><a class="btn" id="gmail" target="_blank" rel="noopener">Open Gmail</a><a class="btn" id="mail">Use another email app</a><a class="btn" data-link="phone" href="#visit">Call reception</a></div>
+      <p>You can also email these details to <span data-text="email"></span>:</p>
+      <p id="request"></p>
+    </div>
   </form>
 </div></section>
 </main>
@@ -154,7 +159,7 @@
 
 <nav class="bar" aria-label="Quick actions"><a data-link="phone" href="#visit">Call</a><a data-link="map" href="#visit">Directions</a><a href="#appointment">Appointment</a></nav>
 
-<script type="module" src="script.js?v=6"></script>
+<script type="module" src="script.js?v=7"></script>
 <script type="module" src="turn.js?v=1"></script>
 </body>
 </html>
