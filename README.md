@@ -24,18 +24,8 @@ The public website of Ankur Maternity Hospital in Jalgaon, Maharashtra, a privat
 
 In an emergency, call reception. If no one answers, call 112.
 
-### Run it locally
-
-```sh
-git clone https://github.com/Sahil-1918912/Ankur-Maternity-Hospital.git
-cd Ankur-Maternity-Hospital
-python3 -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
-
 ## Privacy
 
-The site has no server, database or analytics. Appointment details stay in the visitor's browser until they send the email themselves.
+Appointment details stay in the visitor's browser until they send the email themselves.
 
 The hospital's name, logo and photographs belong to Ankur Maternity Hospital.
