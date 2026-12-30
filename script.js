@@ -3,7 +3,9 @@ const hospital = {
   phone: '0257-2227335',
   phoneLink: 'tel:+912572227335',
   map: 'https://maps.app.goo.gl/JpPoB9mwDVEi7yqMA',
-  email: 'drsudhirnarkhede@gmail.com'
+  email: 'drsudhirnarkhede@gmail.com',
+  telegram: '@ANKURMH2227335',
+  telegramLink: 'https://t.me/ANKURMH2227335'
 };
 
 for (const el of document.querySelectorAll('[data-text]')) {
@@ -14,7 +16,7 @@ for (const el of document.querySelectorAll('[data-text]')) {
   need.textContent = el.textContent + ' needed';
   el.replaceChildren(need);
 }
-const links = { phone: hospital.phoneLink, map: hospital.map };
+const links = { phone: hospital.phoneLink, map: hospital.map, telegram: hospital.telegramLink };
 for (const a of document.querySelectorAll('[data-link]')) {
   if (links[a.dataset.link]) a.href = links[a.dataset.link];
 }
