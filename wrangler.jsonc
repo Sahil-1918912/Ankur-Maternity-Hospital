@@ -1,0 +1,12 @@
+{
+  // Cloudflare hosting. The files to publish are listed in .assetsignore.
+  "name": "ankur-maternity-hospital",
+  "compatibility_date": "2026-12-30",
+  "assets": { "directory": "." },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "ankurmaternityhospital.com", "custom_domain": true },
+    { "pattern": "www.ankurmaternityhospital.com", "custom_domain": true }
+  ]
+}
