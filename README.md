@@ -24,19 +24,6 @@ The public website of Ankur Maternity Hospital in Jalgaon, Maharashtra, a privat
 
 In an emergency, call reception. If no one answers, call 112.
 
-## How it is built
-
-The site is plain HTML, CSS and JavaScript. It has no framework, no packages to install and no build step, so any static web host can serve it. Fonts load from Google Fonts.
-
-| Path | What it holds |
-|---|---|
-| `index.html` | All page content, including doctor profiles, address and hours |
-| `styles.css` | Colours, type and layout |
-| `script.js` | Contact details and the appointment form |
-| `turn.js` | The building that turns when dragged |
-| `images/` | Doctor photos and the building pictures |
-| `docs/` | Images used in this readme |
-
 ### Run it locally
 
 ```sh
@@ -46,20 +33,6 @@ python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>.
-
-## Updating the site
-
-**Contact details.** Phone, map link, appointment email and Telegram account are in the `hospital` object at the top of `script.js`. A detail left empty shows as a dashed "needed" box on the page.
-
-**Address, hours and doctor profiles.** These are in `index.html`. If the Sunday hours change, also update the Sunday rule in `script.js`.
-
-**Telegram QR code.** The code is drawn in `index.html`. If the Telegram username changes, replace the drawing as well as the link.
-
-**Photos.** Give a replacement photo a new file name and update its `src` in `index.html`.
-
-**Styles and scripts.** Browsers keep old copies of files. After editing `styles.css`, `script.js` or `turn.js`, raise that file's `?v=` number in `index.html`.
-
-**Building pictures.** `turn.js` swaps 25 ready-made pictures from `images/building-turn/`, in 1400 px for large screens and 720 px for phones. Each step turns the building by 3 degrees, and number 16 is the opening view.
 
 ## Privacy
 
