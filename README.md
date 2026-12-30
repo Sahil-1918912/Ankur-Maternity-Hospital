@@ -36,6 +36,6 @@ Then open <http://localhost:8000>.
 
 ## Privacy
 
-The site has no server, database or analytics. Appointment details stay in the visitor's browser until they send the email themselves.
+The site has no server or database. Cloudflare Web Analytics counts visits to the page. Appointment details stay in the visitor's browser until they send the email themselves.
 
 The hospital's name, logo and photographs belong to Ankur Maternity Hospital.
